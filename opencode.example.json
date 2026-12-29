@@ -1,0 +1,25 @@
+{
+  "provider": {
+    "colab-muse": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Colab Muse",
+      "options": {
+        "baseURL": "http://127.0.0.1:8080/v1",
+        "apiKey": "sk-colab-local"
+      },
+      "models": {
+        "muse-glimmer-1.5": {
+          "name": "Muse Glimmer 1.5 30B (Colab)",
+          "tool_call": true,
+          "limit": {
+            "context": 65536,
+            "output": 8192
+          }
+        }
+      }
+    }
+  },
+  "compaction": {
+    "buffer": 8192
+  }
+}

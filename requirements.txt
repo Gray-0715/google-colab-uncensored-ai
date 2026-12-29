@@ -1,0 +1,4 @@
+customtkinter==6.0.0
+Pillow==13.0.0
+websocket-client==1.9.2
+google-colab-cli @ git+https://github.com/googlecolab/google-colab-cli.git@8ba63ff1702dc15a7ac47bf68d187ca826f1d9b7
